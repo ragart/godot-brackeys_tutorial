@@ -44,7 +44,6 @@ animations = [{
 size = Vector2(10, 14)
 
 [node name="Slime" type="Node2D"]
-z_index = 5
 script = ExtResource("1_n6pvg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
